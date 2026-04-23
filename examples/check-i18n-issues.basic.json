@@ -1,0 +1,5 @@
+{
+  "rootDir": "tests/fixtures/i18n-missing-keys",
+  "localeDir": "src/locales",
+  "defaultLocale": "en"
+}

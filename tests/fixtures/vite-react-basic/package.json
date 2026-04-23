@@ -1,0 +1,10 @@
+{
+  "name": "vite-react-basic",
+  "private": true,
+  "dependencies": {
+    "@vitejs/plugin-react": "^latest",
+    "react": "^latest",
+    "react-dom": "^latest",
+    "vite": "^latest"
+  }
+}

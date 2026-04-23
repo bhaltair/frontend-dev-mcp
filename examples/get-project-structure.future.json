@@ -1,0 +1,7 @@
+{
+  "rootDir": "tests/fixtures/vite-react-basic",
+  "includeRoutes": true,
+  "includeModules": true,
+  "includeConfigs": true,
+  "maxDepth": 4
+}

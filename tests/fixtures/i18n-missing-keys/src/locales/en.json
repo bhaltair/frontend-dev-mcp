@@ -1,0 +1,16 @@
+{
+  "common": {
+    "submit": "Submit",
+    "cancel": "Cancel"
+  },
+  "profile": {
+    "title": "Profile"
+  },
+  "settings": {
+    "title": "Settings"
+  },
+  "ignored": {
+    "title": "Ignored title",
+    "file": "Ignored file"
+  }
+}

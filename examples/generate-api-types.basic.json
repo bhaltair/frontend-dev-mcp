@@ -1,0 +1,7 @@
+{
+  "source": "tests/fixtures/openapi-basic/openapi.json",
+  "outputDir": "src/generated/api",
+  "clientStyle": "fetch",
+  "generateHooks": false,
+  "includeTags": ["user"]
+}

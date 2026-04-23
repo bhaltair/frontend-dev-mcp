@@ -1,0 +1,40 @@
+{
+  "name": "frontend-dev-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for frontend project structure analysis, OpenAPI API generation, and i18n checks.",
+  "type": "module",
+  "bin": {
+    "frontend-dev-mcp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "test": "npm run test:unit && npm run test:integration",
+    "test:unit": "vitest run tests/checkI18nIssues.test.ts tests/generateApiTypes.test.ts tests/getProjectStructure.test.ts",
+    "test:integration": "npm run build && vitest run tests/mcpServer.integration.test.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "keywords": [
+    "mcp",
+    "frontend",
+    "openapi",
+    "i18n"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.13.0",
+    "yaml": "^2.8.3",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
